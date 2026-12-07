@@ -784,5 +784,71 @@
     "ticker": "053300",
     "name": "한국정보인증",
     "signal_close": 8420.0
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "150900",
+    "name": "파수AI",
+    "signal_close": 11330.0
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "356680",
+    "name": "엑스게이트",
+    "signal_close": 34000.0
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "053300",
+    "name": "한국정보인증",
+    "signal_close": 10940.0
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "170790",
+    "name": "파이오링크",
+    "signal_close": 16640.0
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "443670",
+    "name": "에스피소프트",
+    "signal_close": 7850.0
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "089590",
+    "name": "제주항공",
+    "signal_close": 9550.0
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "067920",
+    "name": "이글루",
+    "signal_close": 9680.0
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "136540",
+    "name": "윈스테크넷",
+    "signal_close": 17380.0
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "012750",
+    "name": "에스원",
+    "signal_close": 111300.0
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "041460",
+    "name": "한국전자인증",
+    "signal_close": 4810.0
+  },
+  {
+    "date": "2026-12-07",
+    "ticker": "011200",
+    "name": "HMM",
+    "signal_close": 24650.0
   }
 ]
