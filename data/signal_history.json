@@ -850,5 +850,23 @@
     "ticker": "011200",
     "name": "HMM",
     "signal_close": 24650.0
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "443670",
+    "name": "에스피소프트",
+    "signal_close": 9980.0
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "067920",
+    "name": "이글루",
+    "signal_close": 12560.0
+  },
+  {
+    "date": "2026-12-08",
+    "ticker": "244920",
+    "name": "에이플러스에셋",
+    "signal_close": 15840.0
   }
 ]
