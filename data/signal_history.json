@@ -892,5 +892,11 @@
     "ticker": "173130",
     "name": "오파스넷",
     "signal_close": 8590.0
+  },
+  {
+    "date": "2026-12-11",
+    "ticker": "093050",
+    "name": "LF",
+    "signal_close": 25550.0
   }
 ]
