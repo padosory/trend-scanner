@@ -898,5 +898,71 @@
     "ticker": "093050",
     "name": "LF",
     "signal_close": 25550.0
+  },
+  {
+    "date": "2026-12-14",
+    "ticker": "170790",
+    "name": "파이오링크",
+    "signal_close": 24600.0
+  },
+  {
+    "date": "2026-12-14",
+    "ticker": "340450",
+    "name": "지씨지놈",
+    "signal_close": 12380.0
+  },
+  {
+    "date": "2026-12-14",
+    "ticker": "290270",
+    "name": "휴네시온",
+    "signal_close": 5460.0
+  },
+  {
+    "date": "2026-12-14",
+    "ticker": "041460",
+    "name": "한국전자인증",
+    "signal_close": 6150.0
+  },
+  {
+    "date": "2026-12-14",
+    "ticker": "298690",
+    "name": "에어부산",
+    "signal_close": 2430.0
+  },
+  {
+    "date": "2026-12-14",
+    "ticker": "411080",
+    "name": "샌즈랩",
+    "signal_close": 10060.0
+  },
+  {
+    "date": "2026-12-14",
+    "ticker": "004100",
+    "name": "태양금속",
+    "signal_close": 4140.0
+  },
+  {
+    "date": "2026-12-14",
+    "ticker": "236200",
+    "name": "슈프리마",
+    "signal_close": 69600.0
+  },
+  {
+    "date": "2026-12-14",
+    "ticker": "173130",
+    "name": "오파스넷",
+    "signal_close": 9080.0
+  },
+  {
+    "date": "2026-12-14",
+    "ticker": "093520",
+    "name": "매커스",
+    "signal_close": 33500.0
+  },
+  {
+    "date": "2026-12-14",
+    "ticker": "003490",
+    "name": "대한항공",
+    "signal_close": 33050.0
   }
 ]
