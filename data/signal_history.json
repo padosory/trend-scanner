@@ -1006,5 +1006,35 @@
     "ticker": "003780",
     "name": "진양산업",
     "signal_close": 9210.0
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "052460",
+    "name": "아이크래프트",
+    "signal_close": 10140.0
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "122350",
+    "name": "삼기",
+    "signal_close": 2265.0
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "032620",
+    "name": "GC메디아이",
+    "signal_close": 4300.0
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "028050",
+    "name": "삼성E&A",
+    "signal_close": 72500.0
+  },
+  {
+    "date": "2026-12-18",
+    "ticker": "006120",
+    "name": "SK디스커버리",
+    "signal_close": 73800.0
   }
 ]
