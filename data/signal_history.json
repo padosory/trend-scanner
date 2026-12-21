@@ -1036,5 +1036,17 @@
     "ticker": "006120",
     "name": "SK디스커버리",
     "signal_close": 73800.0
+  },
+  {
+    "date": "2026-12-21",
+    "ticker": "340450",
+    "name": "지씨지놈",
+    "signal_close": 15140.0
+  },
+  {
+    "date": "2026-12-21",
+    "ticker": "032620",
+    "name": "GC메디아이",
+    "signal_close": 4555.0
   }
 ]
