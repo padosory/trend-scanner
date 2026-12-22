@@ -1048,5 +1048,17 @@
     "ticker": "032620",
     "name": "GC메디아이",
     "signal_close": 4555.0
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "027410",
+    "name": "BGF",
+    "signal_close": 5240.0
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "072710",
+    "name": "농심홀딩스",
+    "signal_close": 99900.0
   }
 ]
