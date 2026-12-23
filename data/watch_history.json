@@ -1,12 +1,12 @@
 {
-  "last_scan": "2026-12-22",
+  "last_scan": "2026-12-23",
   "items": {
     "079940": {
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-22",
-      "days": 31,
+      "last_seen": "2026-12-23",
+      "days": 32,
       "reason": "고가 근접",
-      "proximity_pct": 92.8,
+      "proximity_pct": 92.9,
       "high_52w": 52500.0,
       "out_streak": 0,
       "shape": "수축"
@@ -18,28 +18,18 @@
       "reason": "고가 근접",
       "proximity_pct": 93.6,
       "high_52w": 20450.0,
-      "out_streak": 0,
-      "shape": "정체"
-    },
-    "024720": {
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-22",
-      "days": 10,
-      "reason": "고가 근접",
-      "proximity_pct": 91.4,
-      "high_52w": 11170.0,
-      "out_streak": 0,
+      "out_streak": 1,
       "shape": "정체"
     },
     "092730": {
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-21",
-      "days": 8,
+      "last_seen": "2026-12-23",
+      "days": 9,
       "reason": "고가 근접",
-      "proximity_pct": 91.7,
+      "proximity_pct": 91.9,
       "high_52w": 26000.0,
-      "out_streak": 1,
-      "shape": "정체"
+      "out_streak": 0,
+      "shape": "수축"
     },
     "453340": {
       "first_seen": "2026-12-10",
@@ -48,77 +38,48 @@
       "reason": "고가 근접",
       "proximity_pct": 92.2,
       "high_52w": 21500.0,
-      "out_streak": 0,
+      "out_streak": 1,
       "shape": "정체"
     },
     "004690": {
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-22",
-      "days": 8,
+      "last_seen": "2026-12-23",
+      "days": 9,
       "reason": "고가 근접",
-      "proximity_pct": 91.0,
+      "proximity_pct": 92.8,
       "high_52w": 162700.0,
       "out_streak": 0,
       "shape": "정체"
     },
     "192820": {
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-22",
-      "days": 5,
+      "last_seen": "2026-12-23",
+      "days": 6,
       "reason": "고가 근접",
       "proximity_pct": 94.8,
       "high_52w": 368000.0,
       "out_streak": 0,
       "shape": "수축"
     },
-    "010640": {
-      "first_seen": "2026-12-14",
-      "last_seen": "2026-12-22",
-      "days": 6,
-      "reason": "고가 근접",
-      "proximity_pct": 92.8,
-      "high_52w": 6670.0,
-      "out_streak": 0,
-      "shape": "정체"
-    },
     "068930": {
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-22",
-      "days": 6,
+      "last_seen": "2026-12-23",
+      "days": 7,
       "reason": "고가 근접",
-      "proximity_pct": 93.7,
+      "proximity_pct": 93.9,
       "high_52w": 11030.0,
       "out_streak": 0,
       "shape": "수축"
     },
     "244920": {
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-22",
-      "days": 5,
+      "last_seen": "2026-12-23",
+      "days": 6,
       "reason": "고가 근접",
-      "proximity_pct": 94.0,
+      "proximity_pct": 93.8,
       "high_52w": 15900.0,
       "out_streak": 0,
       "shape": "정체"
-    },
-    "051630": {
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-22",
-      "days": 5,
-      "reason": "고가 근접",
-      "proximity_pct": 93.2,
-      "high_52w": 9060.0,
-      "out_streak": 0,
-      "shape": "정체"
-    },
-    "030190": {
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21",
-      "days": 2,
-      "reason": "고가 근접",
-      "proximity_pct": 95.0,
-      "high_52w": 18640.0,
-      "out_streak": 1
     },
     "011200": {
       "first_seen": "2026-12-17",
@@ -127,100 +88,56 @@
       "reason": "고가 근접",
       "proximity_pct": 94.2,
       "high_52w": 25100.0,
-      "out_streak": 0,
+      "out_streak": 1,
       "shape": "수축"
     },
     "093050": {
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-22",
-      "days": 4,
-      "reason": "고가 근접",
-      "proximity_pct": 93.2,
+      "last_seen": "2026-12-23",
+      "days": 5,
+      "reason": "거래량 미달",
+      "proximity_pct": 96.8,
       "high_52w": 26450.0,
       "out_streak": 0,
       "shape": "수축"
     },
-    "017890": {
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-22",
-      "days": 4,
-      "reason": "고가 근접",
-      "proximity_pct": 94.7,
-      "high_52w": 16960.0,
-      "out_streak": 0,
-      "shape": "정체"
-    },
-    "273060": {
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
-      "days": 2,
-      "reason": "고가 근접",
-      "proximity_pct": 93.0,
-      "high_52w": 10000.0,
-      "out_streak": 1
-    },
     "036710": {
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
-      "days": 2,
+      "last_seen": "2026-12-23",
+      "days": 3,
       "reason": "고가 근접",
-      "proximity_pct": 94.2,
+      "proximity_pct": 92.0,
       "high_52w": 8220.0,
-      "out_streak": 1
-    },
-    "003780": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "days": 2,
-      "reason": "고가 근접",
-      "proximity_pct": 92.1,
-      "high_52w": 10230.0,
-      "out_streak": 0
+      "out_streak": 0,
+      "shape": "수축"
     },
     "294870": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "days": 1,
+      "last_seen": "2026-12-23",
+      "days": 2,
       "reason": "거래량 미달",
-      "proximity_pct": 98.1,
-      "high_52w": 26800.0,
-      "out_streak": 1
+      "proximity_pct": 99.4,
+      "high_52w": 27000.0,
+      "out_streak": 0
     },
     "003610": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "days": 2,
+      "last_seen": "2026-12-23",
+      "days": 3,
       "reason": "거래량 미달",
-      "proximity_pct": 98.7,
-      "high_52w": 6280.0,
-      "out_streak": 0
+      "proximity_pct": 98.4,
+      "high_52w": 6350.0,
+      "out_streak": 0,
+      "shape": "정체"
     },
     "236200": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "days": 1,
+      "last_seen": "2026-12-23",
+      "days": 2,
       "reason": "고가 근접",
-      "proximity_pct": 94.9,
+      "proximity_pct": 93.9,
       "high_52w": 72200.0,
-      "out_streak": 1
-    },
-    "044820": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "days": 1,
-      "reason": "고가 근접",
-      "proximity_pct": 94.4,
-      "high_52w": 29600.0,
-      "out_streak": 1
-    },
-    "356680": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "days": 1,
-      "reason": "고가 근접",
-      "proximity_pct": 92.7,
-      "high_52w": 35550.0,
-      "out_streak": 1
+      "out_streak": 0
     },
     "173130": {
       "first_seen": "2026-12-21",
@@ -229,16 +146,17 @@
       "reason": "고가 근접",
       "proximity_pct": 91.4,
       "high_52w": 9690.0,
-      "out_streak": 0
+      "out_streak": 1
     },
     "067280": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "days": 2,
+      "last_seen": "2026-12-23",
+      "days": 3,
       "reason": "고가 근접",
-      "proximity_pct": 91.5,
+      "proximity_pct": 92.1,
       "high_52w": 33500.0,
-      "out_streak": 0
+      "out_streak": 0,
+      "shape": "수축"
     },
     "077500": {
       "first_seen": "2026-12-21",
@@ -247,33 +165,15 @@
       "reason": "고가 근접",
       "proximity_pct": 90.0,
       "high_52w": 14500.0,
-      "out_streak": 0
-    },
-    "038290": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "days": 2,
-      "reason": "고가 근접",
-      "proximity_pct": 92.1,
-      "high_52w": 23400.0,
-      "out_streak": 0
+      "out_streak": 1
     },
     "000640": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "days": 1,
-      "reason": "고가 근접",
-      "proximity_pct": 90.0,
-      "high_52w": 121887.0,
-      "out_streak": 1
-    },
-    "150900": {
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "days": 2,
       "reason": "고가 근접",
-      "proximity_pct": 91.2,
-      "high_52w": 13910.0,
+      "proximity_pct": 92.0,
+      "high_52w": 121887.0,
       "out_streak": 0
     },
     "006120": {
@@ -283,14 +183,14 @@
       "reason": "거래량 미달",
       "proximity_pct": 99.4,
       "high_52w": 77500.0,
-      "out_streak": 0
+      "out_streak": 1
     },
     "052460": {
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days": 1,
+      "last_seen": "2026-12-23",
+      "days": 2,
       "reason": "고가 근접",
-      "proximity_pct": 94.8,
+      "proximity_pct": 94.4,
       "high_52w": 10770.0,
       "out_streak": 0
     },
@@ -301,7 +201,7 @@
       "reason": "고가 근접",
       "proximity_pct": 94.2,
       "high_52w": 19620.0,
-      "out_streak": 0
+      "out_streak": 1
     },
     "280360": {
       "first_seen": "2026-12-22",
@@ -310,14 +210,14 @@
       "reason": "고가 근접",
       "proximity_pct": 93.5,
       "high_52w": 155000.0,
-      "out_streak": 0
+      "out_streak": 1
     },
     "212560": {
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days": 1,
+      "last_seen": "2026-12-23",
+      "days": 2,
       "reason": "고가 근접",
-      "proximity_pct": 92.5,
+      "proximity_pct": 90.6,
       "high_52w": 16100.0,
       "out_streak": 0
     },
@@ -328,24 +228,114 @@
       "reason": "고가 근접",
       "proximity_pct": 92.4,
       "high_52w": 11920.0,
-      "out_streak": 0
-    },
-    "054920": {
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
-      "days": 1,
-      "reason": "고가 근접",
-      "proximity_pct": 91.4,
-      "high_52w": 8980.0,
-      "out_streak": 0
+      "out_streak": 1
     },
     "032620": {
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "days": 2,
+      "reason": "고가 근접",
+      "proximity_pct": 90.0,
+      "high_52w": 4750.0,
+      "out_streak": 0
+    },
+    "005430": {
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days": 1,
+      "reason": "거래량 미달",
+      "proximity_pct": 99.6,
+      "high_52w": 116800.0,
+      "out_streak": 0
+    },
+    "041520": {
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days": 1,
+      "reason": "거래량 미달",
+      "proximity_pct": 99.5,
+      "high_52w": 14780.0,
+      "out_streak": 0
+    },
+    "072710": {
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days": 1,
+      "reason": "거래량 미달",
+      "proximity_pct": 98.2,
+      "high_52w": 102800.0,
+      "out_streak": 0
+    },
+    "122350": {
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days": 1,
+      "reason": "고가 근접",
+      "proximity_pct": 94.6,
+      "high_52w": 2400.0,
+      "out_streak": 0
+    },
+    "004100": {
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days": 1,
+      "reason": "고가 근접",
+      "proximity_pct": 94.2,
+      "high_52w": 4340.0,
+      "out_streak": 0
+    },
+    "012030": {
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days": 1,
+      "reason": "고가 근접",
+      "proximity_pct": 93.8,
+      "high_52w": 2910.0,
+      "out_streak": 0
+    },
+    "415640": {
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "days": 1,
       "reason": "고가 근접",
       "proximity_pct": 91.4,
-      "high_52w": 4750.0,
+      "high_52w": 11380.0,
+      "out_streak": 0
+    },
+    "282330": {
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days": 1,
+      "reason": "고가 근접",
+      "proximity_pct": 91.1,
+      "high_52w": 156600.0,
+      "out_streak": 0
+    },
+    "036800": {
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days": 1,
+      "reason": "고가 근접",
+      "proximity_pct": 90.3,
+      "high_52w": 8750.0,
+      "out_streak": 0
+    },
+    "293940": {
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days": 1,
+      "reason": "고가 근접",
+      "proximity_pct": 90.3,
+      "high_52w": 6270.0,
+      "out_streak": 0
+    },
+    "138040": {
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "days": 1,
+      "reason": "고가 근접",
+      "proximity_pct": 90.3,
+      "high_52w": 149800.0,
       "out_streak": 0
     }
   },
@@ -5602,6 +5592,97 @@
           "days_watched": 1,
           "cause": "밴드 이탈",
           "proximity_pct": 85.0
+        }
+      ]
+    },
+    "2026-12-23": {
+      "new": 11,
+      "kept": 16,
+      "promoted": 2,
+      "exited": 10,
+      "baseline": false,
+      "promoted_items": [
+        {
+          "ticker": "017890",
+          "name": "한국알콜",
+          "days_watched": 4
+        },
+        {
+          "ticker": "044820",
+          "name": "코스맥스비티아이",
+          "days_watched": 1
+        }
+      ],
+      "exited_items": [
+        {
+          "ticker": "024720",
+          "name": "콜마홀딩스",
+          "days_watched": 10,
+          "cause": "유동성 탈락",
+          "proximity_pct": 94.4
+        },
+        {
+          "ticker": "010640",
+          "name": "진양폴리",
+          "days_watched": 6,
+          "cause": "밴드 이탈",
+          "proximity_pct": 79.5
+        },
+        {
+          "ticker": "051630",
+          "name": "진양화학",
+          "days_watched": 5,
+          "cause": "밴드 이탈",
+          "proximity_pct": 76.6
+        },
+        {
+          "ticker": "030190",
+          "name": "NICE평가정보",
+          "days_watched": 2,
+          "cause": "필터 탈락",
+          "proximity_pct": 97.8
+        },
+        {
+          "ticker": "273060",
+          "name": "와이즈버즈",
+          "days_watched": 2,
+          "cause": "밴드 이탈",
+          "proximity_pct": 88.7
+        },
+        {
+          "ticker": "003780",
+          "name": "진양산업",
+          "days_watched": 2,
+          "cause": "밴드 이탈",
+          "proximity_pct": 81.6
+        },
+        {
+          "ticker": "356680",
+          "name": "엑스게이트",
+          "days_watched": 1,
+          "cause": "밴드 이탈",
+          "proximity_pct": 83.1
+        },
+        {
+          "ticker": "038290",
+          "name": "마크로젠",
+          "days_watched": 2,
+          "cause": "밴드 이탈",
+          "proximity_pct": 85.7
+        },
+        {
+          "ticker": "150900",
+          "name": "파수AI",
+          "days_watched": 2,
+          "cause": "밴드 이탈",
+          "proximity_pct": 84.8
+        },
+        {
+          "ticker": "054920",
+          "name": "한컴위드",
+          "days_watched": 1,
+          "cause": "밴드 이탈",
+          "proximity_pct": 87.3
         }
       ]
     }

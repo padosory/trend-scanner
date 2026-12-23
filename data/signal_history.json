@@ -1060,5 +1060,29 @@
     "ticker": "072710",
     "name": "농심홀딩스",
     "signal_close": 99900.0
+  },
+  {
+    "date": "2026-12-23",
+    "ticker": "027410",
+    "name": "BGF",
+    "signal_close": 5520.0
+  },
+  {
+    "date": "2026-12-23",
+    "ticker": "044820",
+    "name": "코스맥스비티아이",
+    "signal_close": 32250.0
+  },
+  {
+    "date": "2026-12-23",
+    "ticker": "093520",
+    "name": "매커스",
+    "signal_close": 35550.0
+  },
+  {
+    "date": "2026-12-23",
+    "ticker": "017890",
+    "name": "한국알콜",
+    "signal_close": 17090.0
   }
 ]
