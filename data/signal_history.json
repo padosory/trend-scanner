@@ -1084,5 +1084,17 @@
     "ticker": "017890",
     "name": "한국알콜",
     "signal_close": 17090.0
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "212560",
+    "name": "네오오토",
+    "signal_close": 16500.0
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "027410",
+    "name": "BGF",
+    "signal_close": 5890.0
   }
 ]
