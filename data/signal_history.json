@@ -1132,5 +1132,29 @@
     "ticker": "041520",
     "name": "이엘씨",
     "signal_close": 15200.0
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "950200",
+    "name": "소마젠",
+    "signal_close": 6730.0
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "038290",
+    "name": "마크로젠",
+    "signal_close": 27100.0
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "060720",
+    "name": "KH바텍",
+    "signal_close": 20900.0
+  },
+  {
+    "date": "2026-12-29",
+    "ticker": "122350",
+    "name": "삼기",
+    "signal_close": 2555.0
   }
 ]
